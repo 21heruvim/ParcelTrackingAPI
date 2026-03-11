@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ParcelTrackingAPI.API/ParcelTrackingAPI.API.csproj" />
+    <Project Path="src/ParcelTrackingAPI.Application/ParcelTrackingAPI.Application.csproj" />
+    <Project Path="src/ParcelTrackingAPI.Domain/ParcelTrackingAPI.Domain.csproj" />
+    <Project Path="src/ParcelTrackingAPI.Infrastructure/ParcelTrackingAPI.Infrastructure.csproj" />
+  </Folder>
+</Solution>
